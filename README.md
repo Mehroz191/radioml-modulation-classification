@@ -64,5 +64,4 @@ At SNR >= 0 dB most classes are recognised 87 to 100% of the time. Two pairs cau
 Mehroz, Department of Electrical Engineering, University of Engineering and Technology, Peshawar
 
 - GitHub: [Mehroz191](https://github.com/Mehroz191)
-- LinkedIn: [linkedin.com/in/mehroz-khan-77341a167](https://www.linkedin.com/in/mehroz-khan-77341a167)
-- Email: mehrozkhan473@gmail.com
+
